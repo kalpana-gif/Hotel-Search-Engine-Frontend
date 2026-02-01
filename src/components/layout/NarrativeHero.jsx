@@ -443,7 +443,7 @@ to-zinc-600
                                                         day: 'numeric',
                                                         year: 'numeric'
                                                     })
-                                                    : 'Select date'}
+                                                    : 'Select'}
                                             </div>
                                         </div>
                                     </div>
@@ -489,7 +489,7 @@ to-zinc-600
                                                         day: 'numeric',
                                                         year: 'numeric'
                                                     })
-                                                    : 'Select date'}
+                                                    : 'Select'}
                                             </div>
                                         </div>
                                     </div>
